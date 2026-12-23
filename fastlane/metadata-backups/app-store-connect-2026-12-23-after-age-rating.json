@@ -1,0 +1,204 @@
+{
+  "exported_at": "2026-12-23 15:38:18 +0500",
+  "bundle_id": "com.va.commander",
+  "app_infos": [
+    {
+      "state": "READY_FOR_SALE",
+      "localizations": {
+        "ru": {
+          "name": "Commander: App Launcher",
+          "subtitle": "Quickly launch and switch apps",
+          "privacy_policy_url": "https://gist.github.com/vaahmerov/caf8ac439f6a56510acc8275d298b378"
+        },
+        "es-MX": {
+          "name": "Commander: Shortcut Launcher",
+          "subtitle": "Quickly launch and switch apps",
+          "privacy_policy_url": "https://gist.github.com/vaahmerov/caf8ac439f6a56510acc8275d298b378"
+        },
+        "de-DE": {
+          "name": "Commander: App Launcher",
+          "subtitle": "Quickly launch and switch apps",
+          "privacy_policy_url": "https://gist.github.com/vaahmerov/caf8ac439f6a56510acc8275d298b378"
+        },
+        "en-US": {
+          "name": "Commander: App Launcher",
+          "subtitle": "Quickly launch and switch apps",
+          "privacy_policy_url": "https://gist.github.com/vaahmerov/caf8ac439f6a56510acc8275d298b378"
+        }
+      },
+      "age_rating_declaration": {
+        "advertising": false,
+        "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+        "contests": "NONE",
+        "datingAndRelationships": null,
+        "gambling": false,
+        "gamblingSimulated": "NONE",
+        "gunsOrOtherWeapons": "NONE",
+        "healthOrWellnessTopics": false,
+        "kidsAgeBand": null,
+        "lootBox": false,
+        "medicalOrTreatmentInformation": "NONE",
+        "messagingAndChat": false,
+        "parentalControls": false,
+        "profanityOrCrudeHumor": "NONE",
+        "ageAssurance": false,
+        "sexualContentGraphicAndNudity": "NONE",
+        "sexualContentOrNudity": "NONE",
+        "sharedLocation": null,
+        "socialMedia": false,
+        "socialMediaAgeRestricted": false,
+        "horrorOrFearThemes": "NONE",
+        "matureOrSuggestiveThemes": "NONE",
+        "unrestrictedWebAccess": false,
+        "userGeneratedContent": false,
+        "violenceCartoonOrFantasy": "NONE",
+        "violenceRealisticProlongedGraphicOrSadistic": "NONE",
+        "violenceRealistic": "NONE",
+        "ageRatingOverride": "NONE",
+        "ageRatingOverrideV2": "NONE",
+        "koreaAgeRatingOverride": "NONE",
+        "gracRatingClassificationNumber": null,
+        "developerAgeRatingInfoUrl": null
+      }
+    },
+    {
+      "state": "PREPARE_FOR_SUBMISSION",
+      "localizations": {
+        "de-DE": {
+          "name": "Commander: App Launcher",
+          "subtitle": "Quickly launch and switch apps",
+          "privacy_policy_url": "https://gist.github.com/vaahmerov/caf8ac439f6a56510acc8275d298b378"
+        },
+        "en-US": {
+          "name": "Commander: App Launcher",
+          "subtitle": "Quickly launch and switch apps",
+          "privacy_policy_url": "https://gist.github.com/vaahmerov/caf8ac439f6a56510acc8275d298b378"
+        },
+        "ru": {
+          "name": "Commander: App Launcher",
+          "subtitle": "Quickly launch and switch apps",
+          "privacy_policy_url": "https://gist.github.com/vaahmerov/caf8ac439f6a56510acc8275d298b378"
+        },
+        "es-MX": {
+          "name": "Commander: Shortcut Launcher",
+          "subtitle": "Quickly launch and switch apps",
+          "privacy_policy_url": "https://gist.github.com/vaahmerov/caf8ac439f6a56510acc8275d298b378"
+        }
+      },
+      "age_rating_declaration": {
+        "advertising": false,
+        "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+        "contests": "NONE",
+        "datingAndRelationships": false,
+        "gambling": false,
+        "gamblingSimulated": "NONE",
+        "gunsOrOtherWeapons": "NONE",
+        "healthOrWellnessTopics": false,
+        "kidsAgeBand": null,
+        "lootBox": false,
+        "medicalOrTreatmentInformation": "NONE",
+        "messagingAndChat": false,
+        "parentalControls": false,
+        "profanityOrCrudeHumor": "NONE",
+        "ageAssurance": false,
+        "sexualContentGraphicAndNudity": "NONE",
+        "sexualContentOrNudity": "NONE",
+        "sharedLocation": false,
+        "socialMedia": false,
+        "socialMediaAgeRestricted": false,
+        "horrorOrFearThemes": "NONE",
+        "matureOrSuggestiveThemes": "NONE",
+        "unrestrictedWebAccess": false,
+        "userGeneratedContent": false,
+        "violenceCartoonOrFantasy": "NONE",
+        "violenceRealisticProlongedGraphicOrSadistic": "NONE",
+        "violenceRealistic": "NONE",
+        "ageRatingOverride": "NONE",
+        "ageRatingOverrideV2": "NONE",
+        "koreaAgeRatingOverride": "NONE",
+        "gracRatingClassificationNumber": null,
+        "developerAgeRatingInfoUrl": null
+      }
+    }
+  ],
+  "versions": [
+    {
+      "platform": "MAC_OS",
+      "version": "1.16",
+      "state": "PREPARE_FOR_SUBMISSION",
+      "localizations": {
+        "es-MX": {
+          "description": "Meet Commander - the user-friendly, open-source alternative to the Dock that simplifies your daily tasks by providing speedy access to all your essential apps, files, and folders. With Commander, you can easily add your own frequently-used programs and files to the menu and keep them within reach.\n\nAs an open-source project, Commander encourages collaboration and welcomes contributions from the community to improve and expand its features.\n\nRest assured that Commander values your privacy and does not collect any personal information. Furthermore, it is completely free, allowing you to enjoy its powerful features without any cost.",
+          "keywords": "productivity,automation,efficiency,time,saving,keyboard,shortcuts,switcher,instant,manager,fast,easy",
+          "promotional_text": null,
+          "whats_new": "• Mejoras de rendimiento y estabilidad\n• Correcciones menores",
+          "marketing_url": null,
+          "support_url": "https://t.me/vaahmerov"
+        },
+        "ru": {
+          "description": "Meet Commander - the user-friendly, open-source alternative to the Dock that simplifies your daily tasks by providing speedy access to all your essential apps, files, and folders. With Commander, you can easily add your own frequently-used programs and files to the menu and keep them within reach.\n\nAs an open-source project, Commander encourages collaboration and welcomes contributions from the community to improve and expand its features.\n\nRest assured that Commander values your privacy and does not collect any personal information. Furthermore, it is completely free, allowing you to enjoy its powerful features without any cost.",
+          "keywords": "переключатель,программ,приложений,запуск,быстрый,лаунчер,ярлыки,горячие,клавиши,управление,окнами",
+          "promotional_text": null,
+          "whats_new": "• Улучшена стабильность работы\n• Мелкие исправления",
+          "marketing_url": null,
+          "support_url": "https://t.me/vaahmerov"
+        },
+        "en-US": {
+          "description": "Meet Commander - the user-friendly, open-source alternative to the Dock that simplifies your daily tasks by providing speedy access to all your essential apps, files, and folders. With Commander, you can easily add your own frequently-used programs and files to the menu and keep them within reach.\n\nAs an open-source project, Commander encourages collaboration and welcomes contributions from the community to improve and expand its features.\n\nRest assured that Commander values your privacy and does not collect any personal information. Furthermore, it is completely free, allowing you to enjoy its powerful features without any cost.",
+          "keywords": "hot,key,hotkey,radius,open,shortcut,launch,charmstone,menu,status,access,file,quick,widget,dock,app",
+          "promotional_text": null,
+          "whats_new": "• Performance and stability improvements\n• Minor fixes",
+          "marketing_url": null,
+          "support_url": "https://ethereal-expanse.com/support"
+        },
+        "de-DE": {
+          "description": "Meet Commander - the user-friendly, open-source alternative to the Dock that simplifies your daily tasks by providing speedy access to all your essential apps, files, and folders. With Commander, you can easily add your own frequently-used programs and files to the menu and keep them within reach.\n\nAs an open-source project, Commander encourages collaboration and welcomes contributions from the community to improve and expand its features.\n\nRest assured that Commander values your privacy and does not collect any personal information. Furthermore, it is completely free, allowing you to enjoy its powerful features without any cost.",
+          "keywords": "Hotkey,Öffnen,Verknüpfung,Starten,Charmstone,Menu,Status,Zugriff,Datei,Schnell,Widget,Dock,Anwendung",
+          "promotional_text": null,
+          "whats_new": "• Verbesserte Leistung und Stabilität\n• Kleinere Fehlerbehebungen",
+          "marketing_url": null,
+          "support_url": "https://t.me/vaahmerov"
+        }
+      }
+    },
+    {
+      "platform": "MAC_OS",
+      "version": "1.15",
+      "state": "READY_FOR_SALE",
+      "localizations": {
+        "es-MX": {
+          "description": "Meet Commander - the user-friendly, open-source alternative to the Dock that simplifies your daily tasks by providing speedy access to all your essential apps, files, and folders. With Commander, you can easily add your own frequently-used programs and files to the menu and keep them within reach.\n\nAs an open-source project, Commander encourages collaboration and welcomes contributions from the community to improve and expand its features.\n\nRest assured that Commander values your privacy and does not collect any personal information. Furthermore, it is completely free, allowing you to enjoy its powerful features without any cost.",
+          "keywords": "productivity,automation,efficiency,time,saving,keyboard,shortcuts,switcher,instant,manager,fast,easy",
+          "promotional_text": null,
+          "whats_new": "• Mejoras de rendimiento y estabilidad\n• Correcciones menores",
+          "marketing_url": null,
+          "support_url": "https://t.me/vaahmerov"
+        },
+        "en-US": {
+          "description": "Meet Commander - the user-friendly, open-source alternative to the Dock that simplifies your daily tasks by providing speedy access to all your essential apps, files, and folders. With Commander, you can easily add your own frequently-used programs and files to the menu and keep them within reach.\n\nAs an open-source project, Commander encourages collaboration and welcomes contributions from the community to improve and expand its features.\n\nRest assured that Commander values your privacy and does not collect any personal information. Furthermore, it is completely free, allowing you to enjoy its powerful features without any cost.",
+          "keywords": "hot,key,hotkey,radius,open,shortcut,launch,charmstone,menu,status,access,file,quick,widget,dock,app",
+          "promotional_text": null,
+          "whats_new": "• Performance and stability improvements\n• Minor fixes",
+          "marketing_url": null,
+          "support_url": "https://ethereal-expanse.com/support"
+        },
+        "ru": {
+          "description": "Meet Commander - the user-friendly, open-source alternative to the Dock that simplifies your daily tasks by providing speedy access to all your essential apps, files, and folders. With Commander, you can easily add your own frequently-used programs and files to the menu and keep them within reach.\n\nAs an open-source project, Commander encourages collaboration and welcomes contributions from the community to improve and expand its features.\n\nRest assured that Commander values your privacy and does not collect any personal information. Furthermore, it is completely free, allowing you to enjoy its powerful features without any cost.",
+          "keywords": "переключатель,программ,приложений,запуск,быстрый,лаунчер,ярлыки,горячие,клавиши,управление,окнами",
+          "promotional_text": null,
+          "whats_new": "• Улучшена стабильность работы\n• Мелкие исправления",
+          "marketing_url": null,
+          "support_url": "https://t.me/vaahmerov"
+        },
+        "de-DE": {
+          "description": "Meet Commander - the user-friendly, open-source alternative to the Dock that simplifies your daily tasks by providing speedy access to all your essential apps, files, and folders. With Commander, you can easily add your own frequently-used programs and files to the menu and keep them within reach.\n\nAs an open-source project, Commander encourages collaboration and welcomes contributions from the community to improve and expand its features.\n\nRest assured that Commander values your privacy and does not collect any personal information. Furthermore, it is completely free, allowing you to enjoy its powerful features without any cost.",
+          "keywords": "Hotkey,Öffnen,Verknüpfung,Starten,Charmstone,Menu,Status,Zugriff,Datei,Schnell,Widget,Dock,Anwendung",
+          "promotional_text": null,
+          "whats_new": "• Verbesserte Leistung und Stabilität\n• Kleinere Fehlerbehebungen",
+          "marketing_url": null,
+          "support_url": "https://t.me/vaahmerov"
+        }
+      }
+    }
+  ]
+}
